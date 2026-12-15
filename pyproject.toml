@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "langchain-bf16"
-version = "0.1.0"
+version = "0.1.1"
 description = "Official LangChain integration for bf16.ai (1M-context uncensored open-weight LLMs with Zero Data Retention)."
 readme = "README.md"
 license = {text = "MIT"}
