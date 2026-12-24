@@ -18,6 +18,7 @@ BF16_MODELS = {
     "qwen4_35b_a3b": "qwen/qwen4-35b-a3b-uncensored",
     "glm_5_3_flash": "zai-org/glm-5.3-flash-uncensored",
     "glm_5_3": "zai-org/glm-5.3-uncensored",
+    "glm_5_4": "zai-org/glm-5.4-uncensored",
     "kimi_k3_1_pro": "moonshotai/kimi-k3.1-pro-uncensored",
 }
 
